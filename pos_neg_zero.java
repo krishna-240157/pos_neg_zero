@@ -1,6 +1,4 @@
-
 import java.util.Scanner;
-
 public class pos_neg_zero{
    public static void main(String[] args) {
        try(Scanner input = new Scanner(System.in)){
@@ -15,3 +13,4 @@ public class pos_neg_zero{
        }
    }
 }
+//I use try-with-resources because when I use Scanner, I have to close the resource manually.
